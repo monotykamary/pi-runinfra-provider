@@ -20,5 +20,27 @@
       "maxTokensField": "max_tokens"
     },
     "deprecatedAt": "2026-11-20T06:57:56.110Z"
+  },
+  "deepseek-v4-1-flash": {
+    "id": "deepseek-v4-1-flash",
+    "name": "Deepseek V4 1 Flash",
+    "reasoning": false,
+    "input": [
+      "text"
+    ],
+    "cost": {
+      "input": 0.14,
+      "output": 0.58,
+      "cacheRead": 0.03,
+      "cacheWrite": 0
+    },
+    "contextWindow": 1048576,
+    "maxTokens": 1048576,
+    "compat": {
+      "supportsDeveloperRole": false,
+      "supportsStore": false,
+      "maxTokensField": "max_tokens"
+    },
+    "deprecatedAt": "2026-11-30T07:53:49.403Z"
   }
 }
