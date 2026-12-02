@@ -93,7 +93,7 @@
     "cost": {
       "input": 1.6,
       "output": 8,
-      "cacheRead": 0,
+      "cacheRead": 0.16,
       "cacheWrite": 0
     },
     "contextWindow": 1048576,
