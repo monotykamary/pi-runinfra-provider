@@ -76,12 +76,11 @@ pi
 | GLM 5.3 Flash | 1.0M | ✅ | ✅ | $0.11 | $0.03 | $0.45 |
 | Hy4 Flash | 1.0M | ❌ | ❌ | $0.06 | — | $0.25 |
 | Kimi K3 1 Pro | 1.0M | ❌ | ❌ | $1.60 | $0.16 | $8.00 |
-| Nemotron 3.5 Lightning 30B | 262K | ❌ | ✅ | $0.05 | $0.01 | $0.15 |
+| Nemotron 3.5 Lightning 30B | 262K | ❌ | ✅ | $0.07 | $0.02 | $0.20 |
 | Ornith 1.5 35B | 262K | ✅ | ✅ | $0.10 | $0.01 | $0.40 |
-| Qwen3.8 27B | 262K | ❌ | ✅ | $0.10 | $0.01 | $0.40 |
+| Qwen3.8 27B | 262K | ❌ | ✅ | $0.15 | $0.04 | $1.50 |
 | Rightnow Decision | 131K | ❌ | ❌ | — | — | — |
 | Rightnow Writing 1 | 1.0M | ❌ | ❌ | $0.20 | $0.02 | $0.80 |
-| Step 5 Preview | 1.0M | ❌ | ❌ | $0.90 | — | $2.43 |
 | System Zero | 131K | ❌ | ❌ | — | — | — |
 
 *Costs are per million tokens. Prices subject to change — check RunInfra for current pricing.*
