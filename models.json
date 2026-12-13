@@ -1,47 +1,5 @@
 [
   {
-    "id": "deepseek-v4-1-flash-1017",
-    "name": "Deepseek V4 1 Flash 1017",
-    "reasoning": false,
-    "input": [
-      "text"
-    ],
-    "cost": {
-      "input": 0.15,
-      "output": 0.6,
-      "cacheRead": 0,
-      "cacheWrite": 0
-    },
-    "contextWindow": 1048576,
-    "maxTokens": 1048576,
-    "compat": {
-      "supportsDeveloperRole": false,
-      "supportsStore": false,
-      "maxTokensField": "max_tokens"
-    }
-  },
-  {
-    "id": "glm-5-3-flash",
-    "name": "Glm 5 3 Flash",
-    "reasoning": false,
-    "input": [
-      "text"
-    ],
-    "cost": {
-      "input": 0.11,
-      "output": 0.45,
-      "cacheRead": 0,
-      "cacheWrite": 0
-    },
-    "contextWindow": 1048576,
-    "maxTokens": 1048576,
-    "compat": {
-      "supportsDeveloperRole": false,
-      "supportsStore": false,
-      "maxTokensField": "max_tokens"
-    }
-  },
-  {
     "id": "ornith-1-5-35b",
     "name": "Ornith 1.5 35B",
     "reasoning": true,
@@ -99,27 +57,6 @@
     },
     "contextWindow": 131072,
     "maxTokens": 32768,
-    "compat": {
-      "supportsDeveloperRole": false,
-      "supportsStore": false,
-      "maxTokensField": "max_tokens"
-    }
-  },
-  {
-    "id": "rightnow-writing-1",
-    "name": "Rightnow Writing 1",
-    "reasoning": false,
-    "input": [
-      "text"
-    ],
-    "cost": {
-      "input": 0.2,
-      "output": 0.8,
-      "cacheRead": 0.02,
-      "cacheWrite": 0
-    },
-    "contextWindow": 1048576,
-    "maxTokens": 1048576,
     "compat": {
       "supportsDeveloperRole": false,
       "supportsStore": false,
