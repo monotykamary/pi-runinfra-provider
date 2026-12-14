@@ -1,26 +1,4 @@
 {
-  "deepseek-v4-1-flash": {
-    "id": "deepseek-v4-1-flash",
-    "name": "Deepseek V4 1 Flash",
-    "reasoning": false,
-    "input": [
-      "text"
-    ],
-    "cost": {
-      "input": 0.14,
-      "output": 0.58,
-      "cacheRead": 0.03,
-      "cacheWrite": 0
-    },
-    "contextWindow": 1048576,
-    "maxTokens": 1048576,
-    "compat": {
-      "supportsDeveloperRole": false,
-      "supportsStore": false,
-      "maxTokensField": "max_tokens"
-    },
-    "deprecatedAt": "2026-11-30T07:53:49.403Z"
-  },
   "glm-5-3": {
     "id": "glm-5-3",
     "name": "Glm 5 3",
@@ -174,5 +152,94 @@
       "maxTokensField": "max_tokens"
     },
     "deprecatedAt": "2026-12-13T13:08:04.890Z"
+  },
+  "ornith-1-5-35b": {
+    "id": "ornith-1-5-35b",
+    "name": "Ornith 1.5 35B",
+    "reasoning": true,
+    "input": [
+      "text",
+      "image"
+    ],
+    "cost": {
+      "input": 0.1,
+      "output": 0.4,
+      "cacheRead": 0.01,
+      "cacheWrite": 0
+    },
+    "contextWindow": 262144,
+    "maxTokens": 262144,
+    "compat": {
+      "supportsDeveloperRole": false,
+      "supportsStore": false,
+      "maxTokensField": "max_tokens"
+    },
+    "deprecatedAt": "2026-12-14T13:49:23.759Z"
+  },
+  "qwen3-8-27b": {
+    "id": "qwen3-8-27b",
+    "name": "Qwen3.8 27B",
+    "reasoning": true,
+    "input": [
+      "text"
+    ],
+    "cost": {
+      "input": 0.15,
+      "output": 1.5,
+      "cacheRead": 0.04,
+      "cacheWrite": 0
+    },
+    "contextWindow": 262144,
+    "maxTokens": 262144,
+    "compat": {
+      "supportsDeveloperRole": false,
+      "supportsStore": false,
+      "maxTokensField": "max_tokens"
+    },
+    "deprecatedAt": "2026-12-14T13:49:23.759Z"
+  },
+  "rightnow-decision": {
+    "id": "rightnow-decision",
+    "name": "Rightnow Decision",
+    "reasoning": false,
+    "input": [
+      "text"
+    ],
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "contextWindow": 131072,
+    "maxTokens": 32768,
+    "compat": {
+      "supportsDeveloperRole": false,
+      "supportsStore": false,
+      "maxTokensField": "max_tokens"
+    },
+    "deprecatedAt": "2026-12-14T13:49:23.759Z"
+  },
+  "system-zero": {
+    "id": "system-zero",
+    "name": "System Zero",
+    "reasoning": false,
+    "input": [
+      "text"
+    ],
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "contextWindow": 131072,
+    "maxTokens": 32768,
+    "compat": {
+      "supportsDeveloperRole": false,
+      "supportsStore": false,
+      "maxTokensField": "max_tokens"
+    },
+    "deprecatedAt": "2026-12-14T13:49:23.759Z"
   }
 }
